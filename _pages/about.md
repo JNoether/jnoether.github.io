@@ -10,6 +10,9 @@ redirect_from:
 I'm a PhD student at the [Max Planck Institute for Software Systems](https://www.mpi-sws.org/), co-advised by [Adish Singla](https://machineteaching.mpi-sws.org/adishsingla.html) and [Goran Radanovic](https://people.mpi-sws.org/~gradanovic/index.html). My research focuses on the safety of multi-agent systems. What happens when a subset of agents act adversarially, and how we can make such systems more robust. I work on this in three multi-agent settings, agentic systems, world-modelling and embodied AI.
 
 ## Publications
+- **[Toward Adversarially Robust World Models](https://arxiv.org/pdf/2611.28345v1)**\
+With Ethan Rathbun, Christopher Amato, Alina Oprea, and Goran Radanovic\
+Preprint, Under Review\
 - **[CONTRA: Red-Teaming Configurations of Personalizable Agents](https://arxiv.org/pdf/2607.03220)**\
 With Adish Singla and Goran Radanovic\
 Preprint, Under Review\
